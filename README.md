@@ -1,11 +1,11 @@
 ### Hi, I'm Pier 👋
 
-Principal AI Engineer at [Serenis](https://www.serenis.it).
-I build agents and AI products for healthcare, from product discovery to production.
+<a href="https://www.linkedin.com/in/pierandreamorelli/"><img src="https://skillicons.dev/icons?i=linkedin" height="36" alt="LinkedIn" /></a>
+<a href="mailto:pierandreamorelli47@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" height="36" alt="Email" /></a>
 
-<p>
-  <img src="./profile/stats.svg" width="49%" alt="GitHub stats" />
-  <img src="./profile/languages.svg" width="49%" alt="Languages" />
-</p>
+- 🤖 Principal AI Engineer @ [Serenis](https://www.serenis.it), building agents and AI products for healthcare
+- 🧭 From product discovery and roadmap design to production
+- 🎓 BSc Computer Science and MSc Artificial Intelligence
+- 🏠 Italy
 
-[LinkedIn](https://www.linkedin.com/in/pierandreamorelli/)
+<img src="./profile/stats.svg" alt="GitHub stats" />
