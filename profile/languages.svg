@@ -1,7 +1,7 @@
 <svg
   width="467"
-  height="148"
-  viewBox="0 0 467 148"
+  height="127"
+  viewBox="0 0 467 127"
   style="max-width: 100%; height: auto;"
   preserveAspectRatio="xMidYMid meet"
   fill="none"
@@ -15,7 +15,7 @@
        nobody. Delete this comment if you would rather not be counted; the card is
        identical without it, and I will only be a little sad about it :( -->
   <title id="titleId">pierandreamorelli&#39;s languages</title>
-  <desc id="descId">Python: 58.4%, Jupyter Notebook: 22.4%, Terraform: 7.2%, TypeScript: 5.5%, TOML: 2.9%, YAML: 2.7%, Other: 0.8%. calculated analyzing all 297 pull requests</desc>
+  <desc id="descId">Python: 61.9%, Jupyter Notebook: 23.8%, Terraform: 7.7%, TypeScript: 5.9%, Other: 0.8%. calculated analyzing all 297 pull requests</desc>
   <style>
     :root {
       --bg: #ffffff;
@@ -40,9 +40,7 @@
       --lang-1: #da5b0b;
       --lang-2: #844fba;
       --lang-3: #3178c6;
-      --lang-4: #9c4221;
-      --lang-5: #cb171e;
-      --lang-6: #8b949e;
+      --lang-4: #8b949e;
     }
     @media (prefers-color-scheme: dark) {
       :root {
@@ -50,57 +48,45 @@
       --lang-1: #da5b0b;
       --lang-2: #844fba;
       --lang-3: #3178c6;
-      --lang-4: #9f4524;
-      --lang-5: #cb171e;
-      --lang-6: #8b949e;
+      --lang-4: #8b949e;
       }
     }
     .name { font: 600 12.5px 'Segoe UI', Ubuntu, "Helvetica Neue", Sans-Serif; fill: var(--strong); }
     .share { font: 400 12.5px 'Segoe UI', Ubuntu, "Helvetica Neue", Sans-Serif; fill: var(--text); }
     .note { font: 400 10.5px 'Segoe UI', Ubuntu, Sans-Serif; fill: var(--dim); }
     .entry, .note { opacity: 0; animation: fadeIn .3s ease-out forwards; }
-    .note { animation-delay: 690ms; }
+    .note { animation-delay: 550ms; }
     @keyframes fadeIn { from { opacity: 0 } to { opacity: 1 } }
   </style>
-  <rect x="0.5" y="0.5" rx="6" width="466" height="147" stroke="var(--border)" fill="var(--bg)"/>
+  <rect x="0.5" y="0.5" rx="6" width="466" height="126" stroke="var(--border)" fill="var(--bg)"/>
   <g transform="translate(22, 22)">
     <g>
       <g class="entry" style="animation-delay: 120ms" transform="translate(0.0, 0)">
         <circle cx="4" cy="7.5" r="4" fill="var(--lang-0)"/>
         <text class="name" x="16" y="11">Python</text>
-        <text class="share" x="199.5" y="11" text-anchor="end">58.4%</text>
+        <text class="share" x="199.5" y="11" text-anchor="end">61.9%</text>
       </g>
       <g class="entry" style="animation-delay: 190ms" transform="translate(211.5, 0)">
         <circle cx="4" cy="7.5" r="4" fill="var(--lang-1)"/>
         <text class="name" x="16" y="11">Jupyter Notebook</text>
-        <text class="share" x="199.5" y="11" text-anchor="end">22.4%</text>
+        <text class="share" x="199.5" y="11" text-anchor="end">23.8%</text>
       </g>
       <g class="entry" style="animation-delay: 260ms" transform="translate(0.0, 21)">
         <circle cx="4" cy="7.5" r="4" fill="var(--lang-2)"/>
         <text class="name" x="16" y="11">Terraform</text>
-        <text class="share" x="199.5" y="11" text-anchor="end">7.2%</text>
+        <text class="share" x="199.5" y="11" text-anchor="end">7.7%</text>
       </g>
       <g class="entry" style="animation-delay: 330ms" transform="translate(211.5, 21)">
         <circle cx="4" cy="7.5" r="4" fill="var(--lang-3)"/>
         <text class="name" x="16" y="11">TypeScript</text>
-        <text class="share" x="199.5" y="11" text-anchor="end">5.5%</text>
+        <text class="share" x="199.5" y="11" text-anchor="end">5.9%</text>
       </g>
       <g class="entry" style="animation-delay: 400ms" transform="translate(0.0, 42)">
         <circle cx="4" cy="7.5" r="4" fill="var(--lang-4)"/>
-        <text class="name" x="16" y="11">TOML</text>
-        <text class="share" x="199.5" y="11" text-anchor="end">2.9%</text>
-      </g>
-      <g class="entry" style="animation-delay: 470ms" transform="translate(211.5, 42)">
-        <circle cx="4" cy="7.5" r="4" fill="var(--lang-5)"/>
-        <text class="name" x="16" y="11">YAML</text>
-        <text class="share" x="199.5" y="11" text-anchor="end">2.7%</text>
-      </g>
-      <g class="entry" style="animation-delay: 540ms" transform="translate(0.0, 63)">
-        <circle cx="4" cy="7.5" r="4" fill="var(--lang-6)"/>
         <text class="name" x="16" y="11">Other</text>
         <text class="share" x="199.5" y="11" text-anchor="end">0.8%</text>
       </g>
     </g>
-    <text class="note" x="0" y="100">calculated analyzing all 297 pull requests</text>
+    <text class="note" x="0" y="79">calculated analyzing all 297 pull requests</text>
   </g>
 </svg>
